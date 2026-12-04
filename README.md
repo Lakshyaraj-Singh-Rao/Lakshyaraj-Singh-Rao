@@ -92,7 +92,7 @@
 ## 💭 Thought of the Day
 
 <!--QUOTE_START-->
-> "In the midst of movement and chaos, keep stillness inside of you."
+> "Talk is cheap. Show me the code."
 >
-> — *Deepak Chopra*
+> — *Linus Torvalds*
 <!--QUOTE_END-->
